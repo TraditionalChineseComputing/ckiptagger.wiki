@@ -11,6 +11,9 @@ sudo yum install -y  python36-numpy
 # install tensorflow
 python36 demo.py
 ```
-
+* virtualenv
+```
+ sudo yum install -y python36-virtualenv.noarch
+```
 * References
    * https://www.tensorflow.org/install/pip
