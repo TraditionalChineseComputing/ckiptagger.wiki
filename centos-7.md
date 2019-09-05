@@ -9,6 +9,7 @@ sudo pip3 install --upgrade pip
 sudo /usr/local/bin/pip install gdow
 sudo yum install -y  python36-numpy 
 # install tensorflow
+sudo /usr/local/bin/pip install tensorflow tensorflow-gpu
 python36 demo.py
 ```
 * virtualenv
