@@ -25,3 +25,4 @@ Illegal instruction
 ```
 * References
    * https://www.tensorflow.org/install/pip
+   * https://linuxize.com/post/how-to-install-tensorflow-on-centos-7/
