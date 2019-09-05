@@ -16,5 +16,12 @@ python36 demo.py
 ```
  sudo yum install -y python36-virtualenv.noarch
 ```
+* Examples
+```
+[me@os03 ckiptagger]$ python36  demo.py
+Illegal instruction
+[me@os03 ckiptagger]$
+
+```
 * References
    * https://www.tensorflow.org/install/pip
