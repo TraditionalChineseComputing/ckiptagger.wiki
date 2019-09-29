@@ -3,11 +3,18 @@
 ```
 git clone git@github.com:ChineseComputing/ckiptagger.git
 cd ckiptagger/
-python36  setup.py  install
-sudo yum install -y python36-pip.noarch
+python3  setup.py  install
+sudo yum install -y python3-pip.noarch
 sudo pip3 install --upgrade pip
+
+ sudo dnf install -y python36-devel.x86_64
+[me@centos8t01 ckiptagger]$ pip3 install --user --upgrade pip
+Requirement already up-to-date: pip in /usr/local/lib/python3.6/site-packages (19.2.3)
+[me@centos8t01 ckiptagger]$
+sudo /usr/local/bin/pip  uninstall setuptools
+ sudo /usr/local/bin/pip install --ignore-installed setuptools==41.0.0
 sudo /usr/local/bin/pip install gdow
-sudo yum install -y  python36-numpy 
+sudo yum install -y  python3-numpy 
 # install tensorflow
 sudo /usr/local/bin/pip install tensorflow tensorflow-gpu
 python36 demo.py
