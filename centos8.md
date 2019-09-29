@@ -61,7 +61,17 @@ Illegal instruction
    * https://www.tensorflow.org/install/pip
    * https://linuxize.com/post/how-to-install-tensorflow-on-centos-7/
 * Errors
+
 ```
-use envvar TF_XLA_FLAGS=--tf_xla_cpu_global_jit was not set.  If you want XLA:CPU, either set that envvar, or use experimental_jit_scope to enable XLA:CPU.  To confirm that XLA is active, pass --vmodule=xla_compilation_cache=1 (as a proper command-line flag, not via TF_XLA_FLAGS) or set the envvar XLA_FLAGS=--xla_hlo_profile.
+2019-09-29 07:07:09.587134: I tensorflow/compiler/xla/service/service.cc:175]   StreamExecutor device (0): <undefined>, <undefined>
+2019-09-29 07:07:09.758287: W tensorflow/core/framework/allocator.cc:107] Allocation of 12000000 exceeds 10% of system memory.
+2019-09-29 07:07:09.762370: W tensorflow/core/framework/allocator.cc:107] Allocation of 12000000 exceeds 10% of system memory.
+2019-09-29 07:07:09.766949: W tensorflow/core/framework/allocator.cc:107] Allocation of 12000000 exceeds 10% of system memory.
+2019-09-29 07:07:09.770144: W tensorflow/core/framework/allocator.cc:107] Allocation of 12000000 exceeds 10% of system memory.
+2019-09-29 07:07:09.775825: W tensorflow/core/framework/allocator.cc:107] Allocation of 12000000 exceeds 10% of system memory.
+2019-09-29 07:07:10.048862: W tensorflow/compiler/jit/mark_for_compilation_pass.cc:1412] (One-time warning): Not using XLA:CPU for cluster beca                            use envvar TF_XLA_FLAGS=--tf_xla_cpu_global_jit was not set.  If you want XLA:CPU, either set that envvar, or use experimental_jit_scope to ena                            ble XLA:CPU.  To confirm that XLA is active, pass --vmodule=xla_compilation_cache=1 (as a proper command-line flag, not via TF_XLA_FLAGS) or se                            t the envvar XLA_FLAGS=--xla_hlo_profile.
+Killed
+[me@centos8t01 ckiptagger]$
+
 
 ```
