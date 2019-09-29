@@ -60,3 +60,8 @@ Illegal instruction
 * References
    * https://www.tensorflow.org/install/pip
    * https://linuxize.com/post/how-to-install-tensorflow-on-centos-7/
+* Errors
+```
+use envvar TF_XLA_FLAGS=--tf_xla_cpu_global_jit was not set.  If you want XLA:CPU, either set that envvar, or use experimental_jit_scope to enable XLA:CPU.  To confirm that XLA is active, pass --vmodule=xla_compilation_cache=1 (as a proper command-line flag, not via TF_XLA_FLAGS) or set the envvar XLA_FLAGS=--xla_hlo_profile.
+
+```
