@@ -48,11 +48,11 @@ Successfully installed absl-py-0.8.0 astor-0.8.0 gast-0.3.2 google-pasta-0.1.7 g
 ```
 * virtualenv
 ```
- sudo yum install -y python36-virtualenv.noarch
+ sudo yum install -y python3-virtualenv.noarch
 ```
 * Examples
 ```
-[me@os03 ckiptagger]$ python36  demo.py
+[me@os03 ckiptagger]$ python3  demo.py
 Illegal instruction
 [me@os03 ckiptagger]$
 
