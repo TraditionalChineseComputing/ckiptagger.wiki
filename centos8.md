@@ -1,3 +1,13 @@
+* Machine specification
+
+```
+[me@centos8t01 ~]$ free -m
+              total        used        free      shared  buff/cache   available
+Mem:           7790         582        4813           2        2395        6950
+Swap:          2047          10        2037
+[me@centos8t01 ~]$
+
+```
 * Quick note
 
 ```
