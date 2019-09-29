@@ -67,6 +67,27 @@ Illegal instruction
 [me@os03 ckiptagger]$
 
 ```
+* Test
+```
+[me@centos8t01 ckiptagger]$  TF_XLA_FLAGS=--tf_xla_cpu_global_jit python3 demo.py
+<snipped>
+'… 你確定嗎… 不要再騙了……'
+…(ETCCATEGORY)　 (WHITESPACE)　你(Nh)　確定(VK)　嗎(T)　…(ETCCATEGORY)　 (WHITESPACE)　不要(D)　再(D)　騙(VC)　了(Di)　…(ETCCATEGORY)　…(ETCCATEGORY)　
+
+'最多容納59,000個人,或5.9萬人,再多就不行了.這是環評的結論.'
+最多(VH)　容納(VJ)　59,000(Neu)　個(Nf)　人(Na)　,(COMMACATEGORY)　或(Caa)　5.9萬(Neu)　人(Na)　,(COMMACATEGORY)　再(D)　多(D)　就(D)　不行(VH)　了(T)　.(PERIODCATEGORY)　這(Nep)　是(SHI)　環評(Na)　的(DE)　結論(Na)　.(PERIODCATEGORY)　
+(4, 10, 'CARDINAL', '59,000')
+(14, 18, 'CARDINAL', '5.9萬')
+
+'科長說:1,坪數對人數為1:3。2,可以再增加。'
+科長(Na)　說(VE)　:1,(Neu)　坪數(Na)　對(P)　人數(Na)　為(VG)　1:3(Neu)　。(PERIODCATEGORY)　2(Neu)　,(COMMACATEGORY)　可以(D)　再(D)　增加(VHC)　。(PERIODCATEGORY)　
+(4, 6, 'CARDINAL', '1,')
+(12, 13, 'CARDINAL', '1')
+(14, 15, 'CARDINAL', '3')
+(16, 17, 'CARDINAL', '2')
+[me@centos8t01 ckiptagger]$
+
+```
 * References
    * https://www.tensorflow.org/install/pip
    * https://linuxize.com/post/how-to-install-tensorflow-on-centos-7/
