@@ -19,6 +19,33 @@ sudo yum install -y  python3-numpy
 sudo /usr/local/bin/pip install tensorflow tensorflow-gpu
 python36 demo.py
 ```
+
+* sudo /usr/local/bin/pip install tensorflow tensorflow-gpu
+```
+Installing collected packages: google-pasta, protobuf, tensorflow-estimator, grpcio, absl-py, astor, wrapt, numpy, h5py, keras-applications, termcolor, keras-preprocessing, wheel, markdown, werkzeug, tensorboard, gast, tensorflow, tensorflow-gpu
+  Running setup.py install for absl-py ... done
+  Running setup.py install for wrapt ... done
+  Found existing installation: numpy 1.14.3
+    Uninstalling numpy-1.14.3:
+      Successfully uninstalled numpy-1.14.3
+  WARNING: The scripts f2py, f2py3 and f2py3.6 are installed in '/usr/local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  Running setup.py install for termcolor ... done
+  WARNING: The script wheel is installed in '/usr/local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markdown_py is installed in '/usr/local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script tensorboard is installed in '/usr/local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  Running setup.py install for gast ... done
+  WARNING: The scripts freeze_graph, saved_model_cli, tensorboard, tf_upgrade_v2, tflite_convert, toco and toco_from_protos are installed in '/usr/local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The scripts freeze_graph, saved_model_cli, tensorboard, tf_upgrade_v2, tflite_convert, toco and toco_from_protos are installed in '/usr/local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed absl-py-0.8.0 astor-0.8.0 gast-0.3.2 google-pasta-0.1.7 grpcio-1.24.0 h5py-2.10.0 keras-applications-1.0.8 keras-preprocessing-1.1.0 markdown-3.1.1 numpy-1.17.2 protobuf-3.9.2 tensorboard-1.14.0 tensorflow-1.14.0 tensorflow-estimator-1.14.0 tensorflow-gpu-1.14.0 termcolor-1.1.0 werkzeug-0.16.0 wheel-0.33.6 wrapt-1.11.2
+[me@centos8t01 ckiptagger]$
+
+```
 * virtualenv
 ```
  sudo yum install -y python36-virtualenv.noarch
